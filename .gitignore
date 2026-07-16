@@ -48,8 +48,8 @@ checkpoints/
 *.ckpt
 
 # Datasets (14MB+)
-datasets/
 *.csv
+!datasets/**/*.csv
 
 # Temporary files
 hf_upload_temp/
